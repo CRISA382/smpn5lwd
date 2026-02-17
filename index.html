@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMPN 5 LEUWIDAMAR - Uji Coba Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1523050335392-9bc567595838?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-blue-900 text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-white p-1 rounded-full"><img src="https://via.placeholder.com/40" alt="Logo"></div>
+                <span class="font-bold text-xl tracking-wider">SMAN 1 CONTOH</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#" class="hover:text-yellow-400 transition">Beranda</a>
+                <a href="#profil" class="hover:text-yellow-400 transition">Profil</a>
+                <a href="#akademik" class="hover:text-yellow-400 transition">Akademik</a>
+                <a href="#berita" class="hover:text-yellow-400 transition">Berita</a>
+                <a href="#kontak" class="hover:text-yellow-400 transition">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient h-[500px] flex items-center text-center text-white px-4">
+        <div class="container mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 uppercase">Unggul dalam Prestasi, Santun dalam Budi</h1>
+            <p class="text-xl mb-8 opacity-90">Selamat Datang di Official Website SMAN 1 Contoh.</p>
+            <a href="#profil" class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 px-8 py-3 rounded-full font-bold transition">Jelajahi Profil</a>
+        </div>
+    </header>
+
+    <section class="container mx-auto -mt-16 px-6 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+            <div class="bg-white p-6 rounded-lg shadow-xl text-center border-b-4 border-blue-600">
+                <i class="fas fa-users text-3xl text-blue-600 mb-2"></i>
+                <h3 class="text-2xl font-bold">850</h3>
+                <p class="text-gray-500">Siswa Aktif</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-xl text-center border-b-4 border-green-600">
+                <i class="fas fa-chalkboard-teacher text-3xl text-green-600 mb-2"></i>
+                <h3 class="text-2xl font-bold">54</h3>
+                <p class="text-gray-500">Guru & Staf</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-xl text-center border-b-4 border-yellow-600">
+                <i class="fas fa-book text-3xl text-yellow-600 mb-2"></i>
+                <h3 class="text-2xl font-bold">12</h3>
+                <p class="text-gray-500">Ekstrakurikuler</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-xl text-center border-b-4 border-red-600">
+                <i class="fas fa-trophy text-3xl text-red-600 mb-2"></i>
+                <h3 class="text-2xl font-bold">120</h3>
+                <p class="text-gray-500">Prestasi</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="berita" class="py-20 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 uppercase tracking-widest">Berita & Artikel</h2>
+            <div class="w-24 h-1 bg-blue-600 mx-auto mt-2"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-2xl transition">
+                <img src="https://via.placeholder.com/400x250" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <span class="text-sm text-blue-600 font-bold uppercase">Kegiatan</span>
+                    <h4 class="text-xl font-bold mt-2 mb-3">Lomba Kebersihan Kelas Semester Ganjil</h4>
+                    <p class="text-gray-600 text-sm mb-4">Meningkatkan kesadaran siswa akan pentingnya lingkungan belajar yang nyaman...</p>
+                    <a href="#" class="text-blue-900 font-bold hover:underline">Baca Selengkapnya →</a>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-2xl transition">
+                <img src="https://via.placeholder.com/400x250" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <span class="text-sm text-green-600 font-bold uppercase">Prestasi</span>
+                    <h4 class="text-xl font-bold mt-2 mb-3">Juara 1 Olimpiade Matematika Nasional</h4>
+                    <p class="text-gray-600 text-sm mb-4">Salah satu siswa terbaik kami berhasil meraih medali emas di tingkat nasional...</p>
+                    <a href="#" class="text-blue-900 font-bold hover:underline">Baca Selengkapnya →</a>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-2xl transition">
+                <img src="https://via.placeholder.com/400x250" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <span class="text-sm text-red-600 font-bold uppercase">Pengumuman</span>
+                    <h4 class="text-xl font-bold mt-2 mb-3">Penerimaan Peserta Didik Baru 2026</h4>
+                    <p class="text-gray-600 text-sm mb-4">Informasi lengkap terkait pendaftaran siswa baru tahun ajaran 2026/2027...</p>
+                    <a href="#" class="text-blue-900 font-bold hover:underline">Baca Selengkapnya →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontak" class="bg-blue-950 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <h3 class="text-xl font-bold mb-6">Tentang Kami</h3>
+                <p class="text-gray-400 leading-relaxed">SMAN 1 Contoh adalah lembaga pendidikan menengah yang berkomitmen mencetak generasi unggul dalam IPTEK dan IMTAK.</p>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-6">Hubungi Kami</h3>
+                <ul class="space-y-4 text-gray-400">
+                    <li><i class="fas fa-map-marker-alt mr-3 text-yellow-500"></i> Jl. Pendidikan No. 123, Leuwidamar</li>
+                    <li><i class="fas fa-phone mr-3 text-yellow-500"></i> (021) 12345678</li>
+                    <li><i class="fas fa-envelope mr-3 text-yellow-500"></i> info@sman1contoh.sch.id</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-6">Media Sosial</h3>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-blue-800 flex items-center justify-center rounded-full hover:bg-yellow-500 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-blue-800 flex items-center justify-center rounded-full hover:bg-yellow-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-blue-800 flex items-center justify-center rounded-full hover:bg-yellow-500 transition"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-blue-900 mt-12 pt-8 text-center text-gray-500 text-sm">
+            &copy; 2026 SMAN 1 Contoh. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
